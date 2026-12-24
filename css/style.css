@@ -205,9 +205,9 @@ h1, h2, h3, p, dl, dd {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  width: 104px;
   height: 36px;
-  min-width: 42px;
-  padding: 0 10px;
+  padding: 0 12px;
   background-color: var(--surface);
   border: 1px solid var(--border);
   transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease), transform 0.2s var(--ease);
@@ -224,8 +224,8 @@ h1, h2, h3, p, dl, dd {
 }
 
 .btn-logo-lg {
+  width: 116px;
   height: 46px;
-  min-width: 54px;
   padding: 0 16px;
 }
 
@@ -1042,14 +1042,12 @@ h1, h2, h3, p, dl, dd {
   }
 
   .btn-logo {
+    width: 86px;
     height: 34px;
-    padding: 0 8px;
-  }
-
-  .btn-logo-coupang {
     padding: 0 10px;
   }
 
+  .btn-logo .logo-naver,
   .btn-logo-coupang .logo-coupang {
     width: 64px;
     height: 15px;
