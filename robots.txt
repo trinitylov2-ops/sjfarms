@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trinitylov2-ops.github.io/sjfarms/sitemap.xml
