@@ -991,6 +991,15 @@ h1, h2, h3, p, dl, dd {
 
 /* Responsive */
 @media (max-width: 1024px) {
+  .site-nav,
+  .brand-sub {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
     max-height: none;
@@ -1028,15 +1037,6 @@ h1, h2, h3, p, dl, dd {
 }
 
 @media (max-width: 720px) {
-  .site-nav,
-  .brand-sub {
-    display: none;
-  }
-
-  .menu-toggle {
-    display: inline-flex;
-  }
-
   .header-actions .store-group-label {
     display: none;
   }
